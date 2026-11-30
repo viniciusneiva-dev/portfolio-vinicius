@@ -1,0 +1,318 @@
+
+/* Configurações gerais */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F1EEE7;
+    color: #403D37;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho e menu */
+
+header {
+    background-color: #4D483F;
+    padding: 20px 8%;
+    border-bottom: 3px solid #A47757;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+nav a {
+    color: #F1EEE7;
+    text-decoration: none;
+    padding: 5px 0;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #D3A27A;
+}
+
+nav a:focus,
+a:focus,
+button:focus {
+    outline: 2px solid #B58B62;
+    outline-offset: 4px;
+}
+
+/* Conteúdo principal */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 55px 30px;
+}
+
+/* Apresentação inicial */
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding-bottom: 50px;
+    animation: aparecer 0.6s;
+}
+
+.foto {
+    flex-shrink: 0;
+}
+
+.foto img {
+    width: 270px;
+    height: 330px;
+    object-fit: cover;
+    border: 1px solid #B58B62;
+}
+
+.texto {
+    max-width: 700px;
+}
+
+.identificacao {
+    color: #98704F;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.texto h1 {
+    color: #403D37;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.texto h2 {
+    color: #94704F;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.texto p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* Links */
+
+.link-principal {
+    display: inline-block;
+    color: #826044;
+    text-decoration: none;
+    padding-bottom: 5px;
+    margin-top: 8px;
+}
+
+.link-principal:hover {
+    color: #A45F43;
+}
+
+/* Formação e experiência */
+
+.informacoes {
+    display: flex;
+    gap: 55px;
+    padding: 35px 0;
+}
+
+.informacoes article {
+    flex: 1;
+    padding-top: 15px;
+}
+
+.informacoes .rotulo {
+    color: #94704F;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.informacoes h2 {
+    color: #403D37;
+    font-size: 19px;
+    font-weight: normal;
+    margin: 12px 0;
+}
+
+.informacoes ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.informacoes li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.informacoes article p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Áreas de interesse */
+
+.interesses {
+    padding: 30px 0;
+    max-width: 750px;
+}
+
+.interesses h2 {
+    color: #403D37;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.interesses p {
+    line-height: 1.7;
+}
+
+/* Títulos das páginas internas */
+
+.pagina-titulo {
+    margin-bottom: 40px;
+}
+
+.pagina-titulo h1 {
+    color: #403D37;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.pagina-titulo p {
+    line-height: 1.6;
+}
+
+/* Conteúdo das páginas */
+
+.conteudo {
+    max-width: 850px;
+    padding: 25px 0;
+}
+
+.conteudo h2 {
+    color: #79664F;
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.conteudo p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.conteudo li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* Contatos */
+
+.lista-contato {
+    list-style-type: none;
+    padding: 0;
+}
+
+.lista-contato li {
+    margin-bottom: 15px;
+}
+
+.lista-contato a {
+    color: #896345;
+    text-decoration: none;
+}
+
+.lista-contato a:hover {
+    color: #A45F43;
+    text-decoration: underline;
+}
+
+/* Botões */
+
+button {
+    background-color: #777653;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #A45F43;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #4D483F;
+    color: #E9E1D5;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* Animação */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 18px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 35px 20px;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .foto img {
+        width: 220px;
+        height: 270px;
+    }
+
+    .texto h1 {
+        font-size: 30px;
+    }
+
+    .informacoes {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}
